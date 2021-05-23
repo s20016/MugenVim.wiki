@@ -6,7 +6,7 @@ No, that is unnecessary. I made a shell script that'll do the work for you like 
 bash <(curl -s https://raw.githubusercontent.com/s20016/nvim/master/nvim.sh)
 ```
 
-I usually have to test my codes in a fresh virtual environment like Vagrant so whenever I need nvim with enhanced options, a one line command like above really saves time. 
+I usually have to test my codes in a fresh virtual environment like Vagrant so whenever I need nvim with enhanced options, a one line command like above really saves time. Read the script [here](https://github.com/s20016/nvim/blob/main/nvim.sh).
 
 #
 ### **So, how does the shell script work?**
