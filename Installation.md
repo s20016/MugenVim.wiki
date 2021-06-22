@@ -21,10 +21,9 @@ The script will include Python3 and Java by default in the installation process.
 Initially, I was planning to have every options, mappings and plugins summarized in one file however that only contradict my 4th Project's motto: Minimal, Simple and a User-friendly Neovim.
 
 ```bash
-.config
+~/.config
 └── nvim
     ├── session/      # Directory where vim sessions are stored
-    ├── .netrwhist    # History file for netrw_browser
     ├── init.vim      # Contains your plugin
     ├── mapping.vim   # Contains your customized you key-bindings
     ├── plugins.vim   # Contains the plugin's settings
